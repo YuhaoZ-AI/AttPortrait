@@ -7,7 +7,7 @@
 Clone this repo:
 
 ```shell
-git clone https://github.com/samfxbhgh/AttPortrait.git
+git clone https://github.com/YuhaoZ-AI/AttPortrait.git
 cd AttPortrait
 ```
 
